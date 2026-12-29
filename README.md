@@ -38,7 +38,7 @@ Hi, I'm **Harsh Raj**, a Computer Science student who enjoys building practical 
 * 🎓 Currently pursuing **BSc (Hons.) Computer Science**
 * 🔐 Exploring **Cybersecurity**
 * 🤖 Interested in **AI/ML & AI-assisted problem solving**
-* 🧠 Currently learning **C++, Git, Cybersecurity & Blockchain**
+* 🧠 Currently working on **DUNCAN-MPS: A CLI Malicious PyPI Package Inspector**
 * 🛠️ I enjoy building projects that solve real-world problems
 * ⚡ I like experimenting, breaking things, and figuring out how they work
 
